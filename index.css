@@ -1,0 +1,50 @@
+/*header*/
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: #333;
+    color: white;
+    padding: 10px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+}
+nav ul{
+    list-style-type:none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: auto;
+}
+nav li{
+    margin: 5px 10px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+/*main section*/
+.hero{
+    background-image:url(./background2.jpeg);
+    background-size: cover;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    color: white;
+    align-items: center;
+}
+.hero-content{
+    text-align: center;
+    padding: 20px;
+}
+/*footer section*/
+footer{
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    clear: both;
+}

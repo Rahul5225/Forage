@@ -1,0 +1,31 @@
+body{
+    font-family: Arial,sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+.resume{
+    width: 60%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+header{
+    text-align: center;
+    border-bottom: 2px solid #eee;
+    padding bottom:10px; ;
+}
+header h1{
+    margin: 0px;
+    font-size: 3rem;
+}
+header{
+    margin: 5px 0;
+    font-size: 1.2rem;
+    color: #333;
+}
+.contact-info{
+    text-align:center ;
+}
